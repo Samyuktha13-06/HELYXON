@@ -1,0 +1,22 @@
+You are an expert web developer.  
+I want to build a small project called **MoodVibe Journal**.
+
+Requirements (from my task document):
+- A playful web app where users record their daily vibe.
+- Users type their mood (happy, sad, calm, energetic, etc.).
+- Based on the mood:
+   * The background should animate with a matching gradient.
+   * Show a random quote, emoji, or GIF related to that mood.
+   * Suggest a music link (YouTube/Spotify).
+- Save all past moods locally (localStorage) and show them in a history list.
+- App should look nice (rounded corners, soft shadows, smooth transitions).
+- Must use **HTML, CSS, JavaScript** only (no frameworks).
+- Deliver three files: `index.html`, `style.css`, `script.js`.
+
+Please generate the **full working code** for these three files.
+Make sure:
+- `index.html` has the layout (title, input, save button, display for mood/quote/music, and history section).
+- `style.css` has animated gradient background + polished styling.
+- `script.js` handles logic: mood input, background change, random quote/music/GIF, saving to localStorage, and showing history.
+
+

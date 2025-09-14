@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodVibe Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌟 MoodVibe Journal</h1>
+            <p>Capture your daily vibe and let the magic happen!</p>
+        </header>
+
+        <main>
+            <div class="mood-input-section">
+                <div class="input-group">
+                    <input type="text" id="moodInput" placeholder="How are you feeling today? (happy, sad, calm, energetic...)" maxlength="50">
+                    <button id="saveMoodBtn">Save My Vibe</button>
+                </div>
+            </div>
+
+            <div class="mood-display" id="moodDisplay" style="display: none;">
+                <div class="mood-info">
+                    <h2 id="currentMood"></h2>
+                    <div class="mood-emoji" id="moodEmoji"></div>
+                </div>
+                
+                <div class="quote-section">
+                    <h3>💭 Today's Quote</h3>
+                    <p id="moodQuote"></p>
+                </div>
+
+                <div class="music-section">
+                    <h3>🎵 Music for Your Vibe</h3>
+                    <a id="musicLink" href="#" target="_blank" class="music-link">Listen Now</a>
+                </div>
+            </div>
+
+            <div class="history-section">
+                <h3>📚 Your Mood History</h3>
+                <div class="history-controls">
+                    <button id="clearHistoryBtn" class="clear-btn">Clear History</button>
+                </div>
+                <div class="history-list" id="historyList">
+                    <p class="no-history">No moods recorded yet. Start by entering your first mood above!</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
